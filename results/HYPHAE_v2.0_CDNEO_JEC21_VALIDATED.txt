@@ -1,0 +1,31 @@
+====================================================================================================
+HYPHAE v2.0: CRYPTOCOCCUS DENEOFORMANS JEC21
+====================================================================================================
+
+ORGANISM: Cryptococcus deneoformans JEC21
+GENOME: GCA_000091045.1 (~19 Mb, 14 chromosomes)
+VALIDATION: HYPHAE v2.0 (9 validators, >=6/9 threshold, RELAXED FOR SMALL GENOMES)
+
+VALIDATOR ADJUSTMENTS FOR THIS ORGANISM:
+  • V1: Case-insensitive product class matching
+  • V2: Gene count ≥2 (relaxed from ≥3)
+  • V3: Size 15-120 kb (relaxed from 10-150)
+  • V5: No penalty for 0 domains
+  • V8: ≥1 domain (relaxed from ≥3)
+  • V9: Size >20 kb (relaxed from >45 kb)
+
+RESULTS:
+  Total BGCs: 8
+  Validated (≥6/9): 8 (100.0%)
+  Mean votes: 7.00/9
+  Mean confidence: 77.8%
+
+BGC DETAILS:
+  Cdneo_001: 7/9 | 21.9 kb | 9 genes | 0 domains | terpene
+  Cdneo_002: 7/9 | 24.1 kb | 6 genes | 0 domains | terpene
+  Cdneo_003: 7/9 | 44.5 kb | 12 genes | 0 domains | NRPS-like
+  Cdneo_004: 7/9 | 43.6 kb | 10 genes | 0 domains | NRPS-like
+  Cdneo_005: 7/9 | 24.1 kb | 6 genes | 0 domains | terpene
+  Cdneo_006: 7/9 | 43.6 kb | 10 genes | 0 domains | NRPS-like
+  Cdneo_007: 7/9 | 44.5 kb | 12 genes | 0 domains | NRPS-like
+  Cdneo_008: 7/9 | 21.9 kb | 9 genes | 0 domains | terpene

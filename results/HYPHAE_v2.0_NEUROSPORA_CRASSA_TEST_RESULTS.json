@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-08-06T00:09:05.986406",
+  "organism": "Neurospora crassa OR74A",
+  "genome_size_mb": 40.5,
+  "bgc_count": 0,
+  "validated_count": 0,
+  "validated_pct": 0,
+  "validator_framework": "9 independent validators, >=6/9 threshold",
+  "orthogonality_mean_r": null,
+  "orthogonality_status": "COMPUTED",
+  "mean_votes": NaN,
+  "mean_confidence": NaN,
+  "product_classes": {},
+  "validator_contributions": {
+    "V1_MIBiG": 0,
+    "V2_GeneCount": 0,
+    "V3_Size": 0,
+    "V4_Domains": 0,
+    "V5_KmerRarity": 0,
+    "V6_GCConcordance": 0,
+    "V7_CodonBias": 0,
+    "V8_DomainTopology": 0,
+    "V9_TEBoundary": 0
+  },
+  "multi_confidence_components": {
+    "avg_agreement": NaN,
+    "avg_diversity": NaN,
+    "avg_robustness": NaN,
+    "avg_novelty": NaN,
+    "avg_literature": NaN
+  }
+}

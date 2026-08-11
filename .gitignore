@@ -1,0 +1,8 @@
+.hyphae_cache/
+runs/
+fasterq.tmp.*
+*.bak
+*.backup
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,284 @@
+{
+  "samples": [
+    "SRR17970480",
+    "SRR17970481"
+  ],
+  "validation_results": {
+    "SRR17970480": {
+      "validator": "cultured_afumigatus_v1",
+      "scope": "cultured Aspergillus fumigatus; no MAG benchmark comparison",
+      "checks": [
+        {
+          "name": "bgc_count_plausibility",
+          "status": "pass",
+          "observed": 37,
+          "threshold": {
+            "min": 20,
+            "max": 100
+          },
+          "rationale": "Broad cultured A. fumigatus plausibility range; not a completeness estimate."
+        },
+        {
+          "name": "class_distribution",
+          "status": "pass",
+          "observed": {
+            "PKS-NRPS_hybrid": 28,
+            "T1PKS": 6,
+            "NRPS": 3
+          },
+          "threshold": [
+            "NRPS",
+            "PKS-NRPS_hybrid",
+            "T1PKS"
+          ],
+          "rationale": "Expected NRPS, T1PKS, and hybrid classes are present; exact named-cluster identity is not inferred."
+        },
+        {
+          "name": "docking_distribution",
+          "status": "pass",
+          "observed": {
+            "min": 0.396,
+            "max": 0.893,
+            "mean": 0.7711891891891892,
+            "n": 111
+          },
+          "threshold": {
+            "range": [
+              0,
+              1
+            ],
+            "mean_min": 0.7
+          },
+          "rationale": "Checks score normalization and prioritisation-score central tendency only."
+        },
+        {
+          "name": "structure_domain_monotonicity",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "non-negative rank association",
+          "rationale": "Requires at least two retained structure records."
+        },
+        {
+          "name": "literature_linkage_rate",
+          "status": "fail",
+          "observed": 0.0,
+          "threshold": 0.5,
+          "rationale": "Class-level citations are not evidence of exact BGC identity."
+        },
+        {
+          "name": "gliotoxin_nrps_concordance",
+          "status": "pass",
+          "observed": 3,
+          "threshold": ">=1 NRPS",
+          "rationale": "Consistent with an NRPS-containing A. fumigatus repertoire; not identification of gliotoxin."
+        },
+        {
+          "name": "hybrid_class_concordance",
+          "status": "pass",
+          "observed": 28,
+          "threshold": ">=1 hybrid",
+          "rationale": "Hybrid architecture is class-level concordance only; product overlap requires sequence/GCF evidence."
+        },
+        {
+          "name": "docking_domain_correlation",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "reported",
+          "rationale": "Requires aligned domain counts and scores; retained structure mapping is insufficient for a causal claim."
+        },
+        {
+          "name": "beta_glucan_target_priority",
+          "status": "fail",
+          "observed": {
+            "sordarin_EF_Tu": 0.8462162162162162,
+            "ergosterol": 0.667108108108108,
+            "beta_glucan_synthase": 0.8002432432432433
+          },
+          "threshold": "beta-glucan mean highest",
+          "rationale": "Target-class heuristic check, not biological validation."
+        },
+        {
+          "name": "docking_variance_by_class",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "reported",
+          "rationale": "Class variance requires an explicit structure-to-BGC mapping in the result export."
+        },
+        {
+          "name": "bgc_count_reproducibility",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "identical repeat",
+          "rationale": "A second deterministic run was not supplied."
+        },
+        {
+          "name": "bgc_id_reproducibility",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "identical ID set",
+          "rationale": "A second deterministic run was not supplied."
+        },
+        {
+          "name": "docking_rank_reproducibility",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "identical ranking",
+          "rationale": "A second deterministic run was not supplied."
+        }
+      ],
+      "summary": {
+        "pass": 5,
+        "not_assessed": 6,
+        "fail": 2
+      },
+      "limitations": [
+        "Plausibility ranges are guardrails, not sensitivity or specificity.",
+        "Gliotoxin is NRPS-linked (gliP); fumitremorgin is NRPS-linked in published A. fumigatus work. A PKS-NRPS hybrid call alone does not establish either product.",
+        "No repeat state means BGC-ID and docking-ranking reproducibility are not assessed.",
+        "No retained per-BGC docking table means class variance and domain-score correlations are not assessed."
+      ],
+      "literature": [
+        {
+          "claim": "gliotoxin is linked to the gliP NRPS cluster",
+          "url": "https://journals.asm.org/doi/10.1128/ec.00049-06"
+        },
+        {
+          "claim": "fumitremorgin cluster includes a dimodular NRPS",
+          "url": "https://doi.org/10.1002/cbic.200600003"
+        }
+      ]
+    },
+    "SRR17970481": {
+      "validator": "cultured_afumigatus_v1",
+      "scope": "cultured Aspergillus fumigatus; no MAG benchmark comparison",
+      "checks": [
+        {
+          "name": "bgc_count_plausibility",
+          "status": "fail",
+          "observed": 0,
+          "threshold": {
+            "min": 20,
+            "max": 100
+          },
+          "rationale": "Broad cultured A. fumigatus plausibility range; not a completeness estimate."
+        },
+        {
+          "name": "class_distribution",
+          "status": "fail",
+          "observed": {},
+          "threshold": [
+            "NRPS",
+            "PKS-NRPS_hybrid",
+            "T1PKS"
+          ],
+          "rationale": "Expected NRPS, T1PKS, and hybrid classes are present; exact named-cluster identity is not inferred."
+        },
+        {
+          "name": "docking_distribution",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": {
+            "range": [
+              0,
+              1
+            ],
+            "mean_min": 0.7
+          },
+          "rationale": "No retained docking results or supplied aggregate statistics."
+        },
+        {
+          "name": "structure_domain_monotonicity",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "non-negative rank association",
+          "rationale": "Requires at least two retained structure records."
+        },
+        {
+          "name": "literature_linkage_rate",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": 0.5,
+          "rationale": "Class-level citations are not evidence of exact BGC identity."
+        },
+        {
+          "name": "gliotoxin_nrps_concordance",
+          "status": "fail",
+          "observed": 0,
+          "threshold": ">=1 NRPS",
+          "rationale": "Consistent with an NRPS-containing A. fumigatus repertoire; not identification of gliotoxin."
+        },
+        {
+          "name": "hybrid_class_concordance",
+          "status": "fail",
+          "observed": 0,
+          "threshold": ">=1 hybrid",
+          "rationale": "Hybrid architecture is class-level concordance only; product overlap requires sequence/GCF evidence."
+        },
+        {
+          "name": "docking_domain_correlation",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "reported",
+          "rationale": "No per-BGC docking results."
+        },
+        {
+          "name": "beta_glucan_target_priority",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "highest target mean",
+          "rationale": "No per-target docking results."
+        },
+        {
+          "name": "docking_variance_by_class",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "reported",
+          "rationale": "No per-BGC docking results."
+        },
+        {
+          "name": "bgc_count_reproducibility",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "identical repeat",
+          "rationale": "A second deterministic run was not supplied."
+        },
+        {
+          "name": "bgc_id_reproducibility",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "identical ID set",
+          "rationale": "A second deterministic run was not supplied."
+        },
+        {
+          "name": "docking_rank_reproducibility",
+          "status": "not_assessed",
+          "observed": null,
+          "threshold": "identical ranking",
+          "rationale": "A second deterministic run was not supplied."
+        }
+      ],
+      "summary": {
+        "fail": 4,
+        "not_assessed": 9
+      },
+      "limitations": [
+        "Plausibility ranges are guardrails, not sensitivity or specificity.",
+        "Gliotoxin is NRPS-linked (gliP); fumitremorgin is NRPS-linked in published A. fumigatus work. A PKS-NRPS hybrid call alone does not establish either product.",
+        "No repeat state means BGC-ID and docking-ranking reproducibility are not assessed.",
+        "No retained per-BGC docking table means class variance and domain-score correlations are not assessed."
+      ],
+      "literature": [
+        {
+          "claim": "gliotoxin is linked to the gliP NRPS cluster",
+          "url": "https://journals.asm.org/doi/10.1128/ec.00049-06"
+        },
+        {
+          "claim": "fumitremorgin cluster includes a dimodular NRPS",
+          "url": "https://doi.org/10.1002/cbic.200600003"
+        }
+      ]
+    }
+  },
+  "bgc_total": 37,
+  "docking_total": 111
+}

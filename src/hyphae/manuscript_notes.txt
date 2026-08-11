@@ -1,0 +1,4 @@
+Eq. 2: SHA256 verifies file integrity, not scientific validation.
+Eq. 15: Weighted-median ties use the lower coordinate unless explicitly overridden.
+Eq. 24: Domain Jaccard uses presence/absence, not copy counts.
+Eq. 45-49: Stability is the mean across all retained pairwise comparisons.

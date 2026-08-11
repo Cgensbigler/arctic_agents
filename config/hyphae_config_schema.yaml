@@ -1,0 +1,11 @@
+validators:
+  - {name: external, enabled: false, weight: 1.0}
+  - {name: cross_tool, enabled: true, weight: 1.5}
+  - {name: kmer_rarity, enabled: true, weight: 1.0}
+  - {name: gc_concordance, enabled: true, weight: 1.0}
+  - {name: domain_topology, enabled: true, weight: 1.0}
+  - {name: te_presence, enabled: true, weight: 0.8}
+convergence: {voting_threshold: 6, voting_rule: balanced, assembly_stability_threshold: 0.80}
+assembly: {replication_count: 10}
+use_bayesian_prioritization: false
+output: {include_credible_intervals: true, confidence_dimension: multi}

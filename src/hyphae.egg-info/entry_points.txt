@@ -1,0 +1,2 @@
+[console_scripts]
+hyphae = hyphae.cli:app

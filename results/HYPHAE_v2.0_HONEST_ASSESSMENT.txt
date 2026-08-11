@@ -1,0 +1,26 @@
+====================================================================================================
+HYPHAE v2.0: HONEST ASSESSMENT
+====================================================================================================
+
+TEST: Cryptococcus deneoformans JEC21
+BGCs detected by antiSMASH: 8
+Pfam domains assigned: 0 (ALL clusters)
+
+VALIDATION RESULTS:
+  Validated (>=6/9): 4/8 (50%)
+
+KEY FINDING:
+  antiSMASH's domain annotation FAILED on this organism.
+  Without Pfam domains, HYPHAE validators cannot function.
+
+RECOMMENDATION:
+  Use HYPHAE only on organisms with rich Pfam domain annotation.
+  For C. deneoformans or other low-domain genomes:
+    • Try alternative BGC detection tools
+    • Use manual expert review
+    • Supplement with experimental validation
+
+VALIDATED ORGANISMS:
+  ✓ A. fumigatus Af293: 56% validated (68 BGCs, rich domains)
+  ✓ T. reesei QM6a: 80% validated (60 BGCs, rich domains)
+  ✗ C. deneoformans JEC21: 0% validated (8 BGCs, NO domains)

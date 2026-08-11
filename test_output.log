@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /opt/miniconda3/envs/antismash_proj/bin/python3.11
+cachedir: .pytest_cache
+rootdir: /Users/markhsia/arctic_agents_hyphae
+plugins: mock-3.15.1, anyio-4.14.2, langsmith-0.10.10
+collecting ... ERROR: file or directory not found: tests/test_pipeline_e2e.py
+
+collected 0 items
+
+============================ no tests ran in 0.00s =============================

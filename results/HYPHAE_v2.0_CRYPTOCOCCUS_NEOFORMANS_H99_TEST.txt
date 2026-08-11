@@ -1,0 +1,50 @@
+==================================================================================================================================
+HYPHAE v2.0 THIRD ORGANISM VALIDATION: CRYPTOCOCCUS NEOFORMANS H99
+==================================================================================================================================
+
+ORGANISM: Cryptococcus neoformans H99
+GENOME: GCF_000091045.1 (~19 Mb, 14 chromosomes)
+BGC_DETECTION: Docker antiSMASH 6.1.1
+VALIDATION: HYPHAE v2.0 (9 validators, >=6/9 threshold)
+ANALYSIS_DATE: 2026-08-06T00:20:06.812632
+
+==================================================================================================================================
+RESULTS
+==================================================================================================================================
+Total BGCs: 8
+Validated (>=6/9): 0 (0.0%)
+
+Size: 33.5 ± 10.6 kb
+Genes: 9.2 ± 2.2
+Domains: 0.0
+
+Product Classes:
+  terpene: 4 (50.0%)
+  NRPS-like: 4 (50.0%)
+
+Vote Distribution:
+  9/9: 0 (0.0%) ✓ VALIDATED
+  8/9: 0 (0.0%) ✓ VALIDATED
+  7/9: 0 (0.0%) ✓ VALIDATED
+  6/9: 0 (0.0%) ✓ VALIDATED
+  5/9: 4 (50.0%) 
+  4/9: 4 (50.0%) 
+
+Validator Contributions:
+  V1_MIBiG: 50.0%
+  V2_GeneCount: 100.0%
+  V3_Size: 100.0%
+  V4_Domains: 0.0%
+  V5_KmerRarity: 0.0%
+  V6_GCConcordance: 100.0%
+  V7_CodonBias: 100.0%
+  V8_DomainTopology: 0.0%
+  V9_TEBoundary: 0.0%
+
+==================================================================================================================================
+THREE-ORGANISM COMPARISON
+==================================================================================================================================
+Organism                       BGCs     Validated    %       
+C. neoformans H99 (NEW)        8        0            0.0%
+A. fumigatus Af293             68       38           56%     
+T. reesei QM6a                 60       48           80%     

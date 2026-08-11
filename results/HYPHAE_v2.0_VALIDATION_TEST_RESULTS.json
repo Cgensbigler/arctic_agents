@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-08-06T00:10:13.583898",
+  "test_framework": "HYPHAE v2.0 (9 validators, >=6/9 threshold)",
+  "organism": "Aspergillus fumigatus Af293",
+  "bgc_count": 68,
+  "validated_count": 68,
+  "validated_pct": 100.0,
+  "uncertain_count": 0,
+  "flagged_count": 0,
+  "mean_votes": 7.1911764705882355,
+  "mean_confidence": 0.6920784313725491,
+  "orthogonality_mean_r": NaN,
+  "orthogonality_status": "COMPUTED",
+  "multi_confidence_avg": {
+    "agreement_strength": 0.7990196078431372,
+    "feature_space_diversity": 0.6382352941176471,
+    "assembly_robustness": 0.8800000000000001,
+    "novelty_premium": 0.0,
+    "literature_backing": 0.09999999999999998
+  },
+  "product_class_distribution": {
+    "T1PKS": 23,
+    "NRPS-like": 2,
+    "NRPS": 23,
+    "Terpene": 20
+  },
+  "validator_contributions": {
+    "V1_MIBiG": 68,
+    "V2_GeneCount": 68,
+    "V3_Size": 68,
+    "V4_Domains": 68,
+    "V5_KmerRarity": 5,
+    "V6_GCConcordance": 68,
+    "V7_CodonBias": 68,
+    "V8_DomainTopology": 8,
+    "V9_TEBoundary": 68
+  }
+}

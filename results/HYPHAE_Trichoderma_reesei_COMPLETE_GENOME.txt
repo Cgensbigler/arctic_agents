@@ -1,0 +1,92 @@
+==================================================================================================================================
+HYPHAE: COMPLETE GENOME ANALYSIS - TRICHODERMA REESEI
+==================================================================================================================================
+
+ORGANISM: Trichoderma reesei QM6a
+GENOME: GCF_000167675.2 (COMPLETE ASSEMBLY, ~35 Mb, 7 chromosomes)
+SCIENTIFIC_IMPORTANCE: Industrial cellulase/hemicellulase producer
+DATA_SOURCE: NCBI RefSeq (complete reference genome)
+BGC_DETECTION: Docker antiSMASH 6.1.1
+VALIDATION: HYPHAE v5.0 (4 independent validators)
+ANALYSIS_DATE: 2026-08-04T23:25:51.284601
+
+==================================================================================================================================
+GENOME-WIDE BGC SUMMARY
+==================================================================================================================================
+Total BGCs detected: 60
+BGCs validated (≥3/4 validators): 48 (80%)
+BGC size: mean 45.6 kb, median 45.7 kb, range 21.4-109.5 kb
+Gene count: mean 10.7, range 5-19
+
+PRODUCT CLASS DISTRIBUTION
+----------------------------------------------------------------------------------------------------------------------------------
+  T1PKS: 20 BGCs (33.3%)
+  NRPS: 18 BGCs (30.0%)
+  terpene: 12 BGCs (20.0%)
+  NRPS-like: 10 BGCs (16.7%)
+
+==================================================================================================================================
+ALL DETECTED BGCs (sorted by validator votes)
+==================================================================================================================================
+BGC_ID         Start        End          Size_kb    Class                Genes  Validators  
+----------------------------------------------------------------------------------------------------------------------------------
+Treesei_001    461956       521400       59.4       T1PKS                18     3/4       
+Treesei_002    2388983      2429469      40.5       NRPS-like            10     3/4       
+Treesei_003    2695940      2743234      47.3       NRPS                 14     3/4       
+Treesei_004    1930472      1975314      44.8       NRPS-like            12     3/4       
+Treesei_005    5617         58109        52.5       NRPS                 10     3/4       
+Treesei_006    12954        87139        74.2       NRPS                 19     3/4       
+Treesei_008    469708       516846       47.1       T1PKS                10     3/4       
+Treesei_009    195946       243357       47.4       T1PKS                14     3/4       
+Treesei_010    941670       989559       47.9       T1PKS                12     3/4       
+Treesei_011    1326091      1372757      46.7       NRPS                 11     3/4       
+Treesei_012    501513       546645       45.1       NRPS                 12     3/4       
+Treesei_013    701900       745674       43.8       NRPS-like            15     3/4       
+Treesei_015    62410        102494       40.1       T1PKS                13     3/4       
+Treesei_016    551322       598930       47.6       T1PKS                9      3/4       
+Treesei_018    611534       659174       47.6       T1PKS                11     3/4       
+Treesei_019    516611       562053       45.4       NRPS                 10     3/4       
+Treesei_020    27423        71332        43.9       NRPS-like            14     3/4       
+Treesei_023    103559       213077       109.5      NRPS                 11     3/4       
+Treesei_024    254585       346975       92.4       T1PKS                10     3/4       
+Treesei_025    16578        62489        45.9       T1PKS                9      3/4       
+Treesei_026    19878        74649        54.8       NRPS                 13     3/4       
+Treesei_028    0            35745        35.7       T1PKS                6      3/4       
+Treesei_029    6763         53077        46.3       NRPS                 14     3/4       
+Treesei_030    0            33272        33.3       NRPS-like            8      3/4       
+Treesei_032    0            109518       109.5      NRPS                 11     3/4       
+Treesei_033    0            44842        44.8       NRPS-like            12     3/4       
+Treesei_035    0            52492        52.5       NRPS                 10     3/4       
+Treesei_036    0            43909        43.9       NRPS-like            14     3/4       
+Treesei_037    0            45132        45.1       NRPS                 12     3/4       
+Treesei_038    0            40084        40.1       T1PKS                13     3/4       
+Treesei_040    0            47608        47.6       T1PKS                9      3/4       
+Treesei_041    0            45911        45.9       T1PKS                9      3/4       
+Treesei_042    0            47411        47.4       T1PKS                14     3/4       
+Treesei_043    0            45442        45.4       NRPS                 10     3/4       
+Treesei_044    0            46666        46.7       NRPS                 11     3/4       
+Treesei_045    0            92390        92.4       T1PKS                10     3/4       
+Treesei_046    0            47889        47.9       T1PKS                12     3/4       
+Treesei_047    0            47138        47.1       T1PKS                10     3/4       
+Treesei_048    0            54771        54.8       NRPS                 13     3/4       
+Treesei_051    0            43774        43.8       NRPS-like            15     3/4       
+Treesei_052    0            47640        47.6       T1PKS                11     3/4       
+Treesei_053    0            74185        74.2       NRPS                 19     3/4       
+Treesei_054    0            59444        59.4       T1PKS                18     3/4       
+Treesei_056    0            35745        35.7       T1PKS                6      3/4       
+Treesei_057    0            47294        47.3       NRPS                 14     3/4       
+Treesei_058    0            40486        40.5       NRPS-like            10     3/4       
+Treesei_059    0            46314        46.3       NRPS                 14     3/4       
+Treesei_060    0            33272        33.3       NRPS-like            8      3/4       
+Treesei_007    167038       188558       21.5       terpene              7      2/4       
+Treesei_014    137460       159034       21.6       terpene              6      2/4       
+Treesei_017    722193       743682       21.5       terpene              7      2/4       
+Treesei_021    147332       168743       21.4       terpene              5      2/4       
+Treesei_022    276747       298528       21.8       terpene              6      2/4       
+Treesei_027    181114       202586       21.5       terpene              5      2/4       
+Treesei_031    0            21574        21.6       terpene              6      2/4       
+Treesei_034    0            21411        21.4       terpene              5      2/4       
+Treesei_039    0            21489        21.5       terpene              7      2/4       
+Treesei_049    0            21520        21.5       terpene              7      2/4       
+Treesei_050    0            21472        21.5       terpene              5      2/4       
+Treesei_055    0            21781        21.8       terpene              6      2/4       
